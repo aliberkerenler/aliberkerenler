@@ -14,7 +14,6 @@
 - 🏫 Active learner in **42 Istanbul** (Core Curriculum) focusing on Unix/POSIX, multithreading, and low-level C
 - 💼 Former **Software Engineering Intern** at **Turkcell Gaming Technologies (GAME+)**, developing microservices (Spring Boot), Redis integrations, and CMS components (React)
 - ⚙️ Interested in **Distributed Systems**, **Concurrent Programming**, and **Scalable Backend Architectures**
-- 💬 Ask me about **Java/Spring Boot**, **C/System Calls**, **FastAPI**, or **Concurrency**
 
 ---
 
